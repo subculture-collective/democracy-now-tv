@@ -23,6 +23,10 @@ function Archive() {
     {savedOnly ? <FavoriteShelf viewer={viewer} personal={personal} layout={layout} /> : <Library viewer={viewer} heading="Broadcast archive" mark="DN!" metadataFilters layout={layout} renderActions={episode => <FavoriteAction episode={episode} personal={personal} />} />}
     <AccountPanel personal={personal} product="Democracy Now! TV" />
     <ChatPanel chat={chat} personal={personal} viewer={viewer} />
+    <section className="site-notice" aria-labelledby="notice-title"><h2 id="notice-title">About this archive</h2>
+      <p>This is an independent archive. It isn’t made, sponsored or endorsed by Democracy Now!. The programs come from <a href="https://www.democracynow.org/">democracynow.org</a>, which licenses its original content under <a href="https://creativecommons.org/licenses/by-nc-nd/3.0/us/" rel="license">Creative Commons BY-NC-ND 3.0 US</a>: credit the source, no commercial use, no altered versions. Some work inside a program may have a separate license. The name, the logo and the photograph belong to their owners and aren’t covered by that license.</p>
+      <p>For a correction or removal, write to <a href="mailto:info@subcult.tv?subject=Democracy%20Now%20archive%20correction%20or%20removal">info@subcult.tv</a> with the broadcast date and the details of your request.</p>
+      <p>SUBCULT builds and hosts this archive. You can <a href="https://www.patreon.com/subcult">support SUBCULT on Patreon</a>. That money goes to SUBCULT, not to Democracy Now!, and watching is free either way.</p></section>
     <footer><strong>Democracy Now! broadcast archive</strong><span>Independent archive viewer · Video streamed from Internet Archive<br />Original reporting, dates, and source attribution retained.</span><a href="https://www.democracynow.org/" target="_blank" rel="noreferrer">Visit Democracy Now! ↗</a></footer>
   </main>;
 }

@@ -82,3 +82,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 .episode-metadata > div { min-width: 0; }
 .is-theater .screen-layout { grid-template-columns: minmax(0, 1fr); }
 .is-theater .channel { display: none; }
+.site-notice { border-top: 1px solid var(--border); margin-top: 2rem; padding: 1.5rem 0; max-width: 75ch; font-size: .9rem; line-height: 1.6; }
+.site-notice h2 { font-size: 1.1rem; margin: 0 0 .5rem; }
+.site-notice p { margin: 0 0 .75rem; }
+.site-notice a { color: inherit; }
