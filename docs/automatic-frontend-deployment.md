@@ -4,7 +4,7 @@ On GitHub, `Mirror CI` runs the full repository verification and builds the
 deployable frontend image on every pull request branch. Those builds receive no
 registry or deployment credentials. Pushes to main and manual dispatches of main
 run the `Deploy` workflow: it builds the image, publishes it to GitHub Packages,
-joins the tailnet and streams the same image to the existing Almaz service. The
+joins the tailnet and streams the same image to the existing production-server service. The
 Gitea `verify` workflow only repeats the verification on main.
 
 This app uses Compose service `democracy-now-reference`, container `arkhiv-platform-public-20261004-democracy-now-reference-1`, at
@@ -30,7 +30,7 @@ audiovisual review, independent restore and deployment remain separate evidence.
 
 The public image sets `CORE_UPSTREAM` to `democracy-core:8080` at build time,
 using Docker DNS to reach the existing collection-specific API. The default
-`api:8080` remains suitable for the isolated local stack. On Almaz the receiver
+`api:8080` remains suitable for the isolated local stack. On the production server the receiver
 uses a locally reviewed frontend-only Compose baseline and its registered runtime
 guard, so it can deploy without reading sibling services’ private env files.
 

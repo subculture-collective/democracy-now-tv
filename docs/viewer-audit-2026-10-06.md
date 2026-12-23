@@ -4,7 +4,7 @@ This product pins published viewer 0.4.0, core 0.3.0 and engine 0.4.0,
 with registry integrity and immutable receipts from Arkhiv source
 39a49fb45005b001e14218823c22ed19c3de1177. Complete make verify passed in
 an isolated snapshot using this consumer's frozen registry lock, outside
-the engine workspace. Hosted CI is waived while Kvant is down.
+the engine workspace. Hosted CI is waived while the development host is down.
 
 Grid/table preference previously reset on reload. The consumer now stores
 the preference by collection and retains the current view in memory when
