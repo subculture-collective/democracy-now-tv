@@ -18,6 +18,7 @@ test('released viewer composes with Democracy Now navigation, assets and source 
   expect(html).toContain('/assets/amy-goodman.png');
   expect(html).toContain('Broadcast archive');
   expect(html).toContain('Video streamed from Internet Archive');
+  expect(html).toContain('href="https://archive.org/donate/"');
   expect(html).toContain('href="#library"');
   expect(html).toContain('Loading episodes');
 });
